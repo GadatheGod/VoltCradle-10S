@@ -31,12 +31,6 @@ cradle-and-lid enclosure:
 Everything is **fully parametric**: change `n`, `pitch`, `cell_r`, `base_wid`, … and the whole
 holder rebuilds.
 
-![Closed](docs/iso_closed.png)
-
-## Rotation
-
-![Rotation](docs/rotation.gif)
-
 ## 2D drawing
 
 ![2D sketch](docs/holder_sketch.png)
