@@ -2,7 +2,7 @@
 
 # ⚡ VoltCradle-10S
 
-**A parametric 10-cell AAA battery holder (10S · 15 V nominal) — modelled, QC-audited and 3D-print ready.**
+**A parametric 10-cell AAA battery holder (10S · 1.5 V nominal) — modelled, QC-audited and 3D-print ready.**
 
 Designed with **SolidCraft** (parametric CAD) + **Qwen4** (dual-agent AI workflow) · MIT licensed
 
