@@ -19,7 +19,7 @@ Designed with **SolidCraft** (parametric CAD) + **Qwen4** (dual-agent AI workflo
 
 ## What is this?
 
-A **10-cell AAA battery holder** wired in **series (10S → 15 V nominal)**, designed as a printable
+A **10-cell AAA battery holder** wired in **series (10S → 1.5 V nominal)**, designed as a printable
 cradle-and-lid enclosure:
 
 - **Base** — ten semicircular cradles (R5.5) at 12.5 mm pitch, 20 × 2 vent/drain holes,
@@ -47,7 +47,7 @@ holder rebuilds.
 
 | | Value |
 |---|---|
-| Configuration | 10 × AAA in series → **15 V nominal** |
+| Configuration | 10 × AAA in series → **1.5 V nominal** |
 | Closed envelope | **127.5 × 56.4 × 14.5 mm** (latches add 1.2 mm/side) |
 | Cell pitch | 12.5 mm (1.5 mm rib between cradles) |
 | Cradle radius | 5.5 mm (0.25 mm clearance over 10.5 max cell) |
@@ -145,3 +145,4 @@ MIT — see [LICENSE](LICENSE).
 ---
 
 *Modelled, spec'd, QC-audited and rendered with a dual-agent Qwen4 + SolidCraft workflow.*
+*Reference Model only. 
