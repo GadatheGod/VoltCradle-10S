@@ -6,7 +6,7 @@
 
 Designed with **SolidCraft** (parametric CAD) + **Qwen4** (dual-agent AI workflow) · MIT licensed
 
-![Exploded](docs/iso_exploded.png)
+![SolidCraft 0.61 — VoltCradle-10S](docs/solidcraft_screenshot.png)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![CAD](https://img.shields.io/badge/CAD-SolidCraft-blue)
